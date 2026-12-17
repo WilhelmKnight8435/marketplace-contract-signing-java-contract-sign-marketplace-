@@ -1,0 +1,19 @@
+# marketplace-contract-signing-java-contract-sign-marketplace-
+
+> A Java service example for signing marketplace contracts and handing back expiring downloads.
+
+## What this repository proves
+
+User outcome: Shows a server-side signed PDF handoff with one key shared by PDF and storage operations.
+Use case: contract handoff
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `POST /v1/pdf/sign`
+
+Infrai capabilities used: pdf.generate, pdf.sign, storage.bucket.create, storage.object.put, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
